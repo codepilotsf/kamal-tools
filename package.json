@@ -1,0 +1,27 @@
+{
+  "name": "kamal-tools",
+  "version": "1.0.0",
+  "description": "Interactive TUI for managing Kamal 2 deployments",
+  "bin": {
+    "kamal-tools": "./bin/kamal-tools.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "github.com/codepilotsf/kamal-tools"
+  },
+  "keywords": [
+    "kamal",
+    "kamal2",
+    "deploy",
+    "deployment",
+    "devops",
+    "docker",
+    "tui"
+  ],
+  "author": "Codepilot",
+  "license": "MIT"
+}
